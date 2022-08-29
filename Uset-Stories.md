@@ -13,9 +13,9 @@ As a user, I want to upload video, like / unlike video, subscribe/ unsubscribe o
 
 ### Pages in website
 Home Page
-*should show all videos on feed page 
+* should show all videos on feed page 
 * On the left side bar will have links to diffrent pages of website
-* will have sing in or sign out buttons in nav bar
+* will have sign in or sign out buttons in nav bar
 
 play page 
 * Should have single separate page to show playing video.
