@@ -27,3 +27,9 @@
    * GET all Liked videos by current User
    * Add Like (CREATE like)
    * DELETE Like (dislike or unlike video)
+
+
+***
+
+5. Search feature
+   * Get all videos based on serch query parameter
