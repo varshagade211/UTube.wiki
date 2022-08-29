@@ -1,8 +1,8 @@
  1. Video
-   * GET all videos
-   * CREATE/upload new video
-   * UPDATE one of your previously created video information
-   * DELETE a video you had created
+    * GET all videos
+    * CREATE/upload new video
+    * UPDATE one of your previously created video information
+    * DELETE a video you had created
 
 ***
 
@@ -17,13 +17,13 @@
 
 
 3. Subscribe
-   * GET all Subscribed videos of current User
-   * Add Subscribe(CREATE Subscribe)
-   * DELETE Subscribe(Unsubscribe)
+    * GET all Subscribed videos of current User
+    * Add Subscribe(CREATE Subscribe)
+    * DELETE Subscribe(Unsubscribe)
 
 ***
 
 4. Likes
-  * GET all Liked videos by current User
-  * Add Like (CREATE like)
-  * DELETE Like (dislike or unlike video)
+   * GET all Liked videos by current User
+   * Add Like (CREATE like)
+   * DELETE Like (dislike or unlike video)
