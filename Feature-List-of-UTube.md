@@ -33,3 +33,9 @@
 
 5. Search feature
    * Get all videos based on serch query parameter
+
+***
+
+6. likes on comments
+   * Add like to comment
+   * delete like (dislike)
